@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folha 1</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/menu.css">
+
+  <style>
+    /* Estilos Gerais do Corpo */
+    body {
+      font-family: 'Georgia', serif;
+      /* Fonte mais clássica para um livro */
+      line-height: 1.8;
+
+      margin: 0;
+      padding: 20px;
+    }
+
+
+
+    /* Estilos dos Títulos do Livro */
+    h1 {
+      font-family: 'Playfair Display', serif;
+      /* Fonte mais elegante para o título */
+      font-size: 2.5em;
+      text-align: center;
+      color: #000000;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      font-size: 1.8em;
+      text-align: center;
+      color: #000000;
+      font-style: italic;
+      margin-top: 0;
+      margin-bottom: 50px;
+    }
+
+    /* Estilos do Sumário */
+    .sumario-livro {
+      margin: 40px 0;
+    }
+
+    .sumario-livro h3 {
+      font-size: 1.5em;
+      text-align: center;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+      color: #000000;
+      margin-bottom: 20px;
+    }
+
+    .sumario-livro ul {
+      list-style-type: none;
+      /* Remove os marcadores padrão */
+      padding: 0;
+    }
+
+    .sumario-livro li {
+      margin-bottom: 15px;
+      font-size: 1.1em;
+    }
+
+    .sumario-livro a {
+      text-decoration: none;
+      color: #000000;
+      transition: color 0.3s ease;
+      display: block;
+      /* O link ocupa toda a largura do item da lista */
+      padding: 5px 10px;
+      border-left: 3px solid transparent;
+    }
+
+    .sumario-livro a:hover {
+      color: #1e5c8e;
+      background-color: #f0f0f0;
+      border-left-color: #337ab7;
+    }
+
+    /* Estilos para o conteúdo dos capítulos */
+    section {
+      padding-top: 50px;
+      margin-top: -50px;
+    }
+
+    section h2 {
+      text-align: left;
+      font-style: normal;
+      color: #333;
+      margin-top: 40px;
+    }
+
+
+    /* Estilo para os botões de navegação */
+    .navigation-buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 200px;
+      /* Aumenta a distância do conteúdo acima */
+    }
+
+    .button {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 15px 25px;
+      border-radius: 10px;
+      background-color: #be4b69;
+      transition: background-color 0.3s ease;
+    }
+
+    .button:hover {
+      background-color: #BF5E78;
+    }
+
+
+
+
+    @media (max-width: 768px) {
+  body {
+    padding: 10px;
+    font-size: 18px;
+  }
+
+
+/* Responsivo com caixinha */
+@media (max-width: 768px) {
+ 
+  article {
+    padding: 20px;
+    min-height: auto;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  h2 {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+  }
+
+  section p {
+    text-indent: 1em;
+    line-height: 1.6em;
+  }
+
+  .navigation-buttons {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 100px;
+    align-items: center;
+  }
+
+  .button {
+    width: 80%;
+    text-align: center;
+    font-size: 1em;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 16px;
+  }
+
+  .menu ul li a {
+    font-size: 16px;
+  }
+
+  article {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+
+  section p {
+    font-size: 0.95em;
+    text-indent: 0.8em;
+    line-height: 1.5em;
+  }
+
+  .button {
+    padding: 12px 20px;
+    font-size: 0.95em;
+  }
+}}
+
+.hamburger-icon {
+  position: relative;
+  display: block;
+}
+
+.menu input[type="checkbox"] {
+  display: none;
+}
+.menu ul {
+  top: 25px;
+  z-index: 1;
+}
+
+
+  </style>
+
+
+</head>
+
+<body>
+
+
+    <nav class="menu">
+        <input type="checkbox" id="hamburger-menu" />
+        <label for="hamburger-menu" class="hamburger-icon"></label>
+      
+        <ul>
+          <li><a href="../index.html">CAPA</a></li>
+          <li><a href="../html/sumario.html">SUMÁRIO</a></li>
+          <li><a href="../html/galeria.html">GALERIA</a></li>
+          <li><a href="../html/autora.html">AUTORA</a></li>
+        </ul>
+      </nav>
+      
+
+      <article>
+
+        <section id="capitulo1">
+          <h1><span>DIA</span> 5</h1>
+        </section>
+    
+        <section>
+          <p>
+            Eclipse lunares é comum durante alguns anos em nossa cidade, mas em nenhuma das vezes anteriores eu imaginei que
+            da próxima vez que soubesse que estava preste a acontecer novamente seria em visão da Lua Vermelha, tendo como
+            resultado algumas confusões prevista sendo concretizada em meio a uma maldição lunar.</p>
+    
+          <p> A lembrança ainda é nítida em minhas memorias sobre aquela noite, sem desviar o olhar do céu eu conseguia
+            enxergar claramente a fonte de magia vindo até mim.</p>
+    
+          <p>A beira de um penhasco eu lutei para conseguir me manter så mesmo com tamanha dor e sofrimento, tendo que
+            escolher entre o destino ou a surpresa de me tornar outro ser místico.</p>
+    
+    
+    
+    
+          <p> L.H.F.C.
+            <br> 5 de junho de 2023
+          </p>
+    
+    
+    
+        </section>
+    
+    
+        <div class="navigation-buttons">
+          <a href="../html/sumario.html" class="button previous-button">SÚMARIO</a>
+          <a href="../capitulos/capitulo6.html" class="button next-button">DIA 6</a>
+        </div>
+      </article>
+    
+    
+    
+    
+    
+      <script>
+        function toggleMenu() {
+          const menu = document.getElementById("menu-list");
+          menu.classList.toggle("active");
+        }
+      </script>
+      
+    
+    
+    
+    
+    </body>
+    
+    </html>
