@@ -19,10 +19,10 @@
 ## <span style="color:#f06292;">🖋️ Sobre a Autora</span>
 
 <img src="./img/autora.png" alt="Foto de perfil da autora" style="border-radius:50%; width:120px;">  
-🌷 *Ícone decorativo*
+
 
 <p style="color:#ad1457;">
-Bem-vindo! Aqui, a jornada se entrelaça com o texto, onde cada palavra é um passo e cada frase é uma paisagem a ser explorada.
+🌹 Bem-vindo! Aqui, a jornada se entrelaça com o texto, onde cada palavra é um passo e cada frase é uma paisagem a ser explorada.
 </p>
 
 <p style="color:#c2185b;">
